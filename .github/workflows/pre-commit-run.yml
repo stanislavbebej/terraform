@@ -64,7 +64,7 @@ jobs:
 
       # Create PR if needed
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v8.1.1
+        uses: peter-evans/create-pull-request@v8.1.3
         if: always()
         with:
           title: "chore(pre-commit): auto-format code on ${{ steps.ref.outputs.name }}"
