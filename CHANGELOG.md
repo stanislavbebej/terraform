@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.6](https://github.com/stanislavbebej/terraform/compare/v0.1.5...v0.1.6) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump hashicorp/google ([6f0359e](https://github.com/stanislavbebej/terraform/commit/6f0359ea562422abb9cab05d726b4338f17296ea))
+* **deps:** bump peter-evans/create-pull-request ([c826d4e](https://github.com/stanislavbebej/terraform/commit/c826d4ef063cdd460adb76f58843e2f97b4780b3))
+* **deps:** bump the pre-commit-deps group with 3 updates ([6040d10](https://github.com/stanislavbebej/terraform/commit/6040d106e0f4a336cde5840447e2dc126f0d1a3e))
+
 ## [0.1.5](https://github.com/stanislavbebej/terraform/compare/v0.1.4...v0.1.5) (2026-11-02)
 
 
