@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/stanislavbebej/terraform/compare/v0.1.6...v0.1.7) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump the actions-deps group with 2 updates ([b3f9af7](https://github.com/stanislavbebej/terraform/commit/b3f9af7cb18d7125cec2f8cf184a4cffbdbb03be))
+* **deps:** bump the pre-commit-deps group with 2 updates ([0e46030](https://github.com/stanislavbebej/terraform/commit/0e460306b4383fe0b7e02d4e20e8fe38ad12ed70))
+
 ## [0.1.6](https://github.com/stanislavbebej/terraform/compare/v0.1.5...v0.1.6) (2026-12-01)
 
 
